@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>INNOWAVE</title>
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/> <!-- Animate.css -->
+		<!--Inter font begin-->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+		<!--Inter font end-->
+		<link rel="stylesheet" href="./style.css">
+		<!-- AOS scroll animation library -->
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+	</head>
+	<body>
+		<img src="./assets/Innowave logo.webp" id="logo">
+		<svg id="navExpandButton" style="width: 63.5px; height: 63.5px;" viewBox="0 0 63.5 63.5" xmlns="http://www.w3.org/2000/svg">
+			<path d="M 10.75, 15 L 52.75, 15 M 10.75, 31.75 L 52.75, 31.75 M 10.75, 48.5 L 52.75, 48.5" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+		</svg>
+
+		<nav id="navbar">
+			<ul id="navLinks">
+				<li><a href="#logo-section">Home</a></li>
+				<li><a href="#about-innowave">About</a></li>
+				<li><a href="#Competitions-and-Events">Competitions & Events</a></li>
+				<li><a href="#Innofair">Innofair</a></li>
+				<li><a href="#speakers">Our Collaborators</a></li>
+				<li class="dropdown">
+					<a href="#">Events</a>
+					<ul class="dropdown-menu">
+						<li><a href="./on-stage/">On Stage Events</a></li>
+						<li><a href="./off-stage/">Off Stage Events</a></li>
+					</ul>
+				</li>
+			</ul>
+		</nav>
+
+		<section id="logo-section">
+			<div id="logo-section-animation-observe"></div>
+			<div id="logo-section-texts" class="hide">
+				<span>
+					<i class="fa-solid fa-calendar"></i>
+					29 SEPTEMBER 2025 - 30 SEPTEMBER 2025
+				</span>
+				<br>
+				<a style="transition-delay: 10ms;" href="https://maps.app.goo.gl/23eNq8HXCRbkjh41A" target="_blank">
+					<i class="fa-solid fa-map-marker-alt"></i>
+					<span>CHRIST (DEEMED TO BE UNIVERSITY)</span>
+				</a>
+			</div>
+			<div id="button_detail" class="hide" style="transition-delay: 20ms;">
+				<a href="task.pdf" target="_blank">MORE DETAILS</a>
+			</div>
+			<div id="scroll-down-message" class="hide">
+				<span>S</span>
+				<span style="transition-delay: 10ms;">C</span>
+				<span style="transition-delay: 20ms;">R</span>
+				<span style="transition-delay: 30ms;">O</span>
+				<span style="transition-delay: 40ms;">L</span>
+				<span style="transition-delay: 50ms;">L</span>
+				<br>
+				<span style="transition-delay: 60ms;">D</span>
+				<span style="transition-delay: 70ms;">O</span>
+				<span style="transition-delay: 80ms;">W</span>
+				<span style="transition-delay: 90ms;">N</span>
+				<br>
+				<span style="transition-delay: 100ms; width: 100%;">
+					<svg viewBox="0 0 100 30" xmlns="http://www.w3.org/2000/svg">
+						<path d="M 10, 10 L 45, 25 A 10 10, 0 0, 0 55, 25 L 90, 10" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+					</svg>
+				</span>
+			</div>
+		</section>
+
+		<section id="about-innowave" class="position-relative text-dark">
+			<div id="about-section-bg-carousel">
+                <img src="./assets/about-section-slideshow/1.webp">
+                <img src="./assets/about-section-slideshow/2.webp">
+                <img src="./assets/about-section-slideshow/3.webp">
+                <img src="./assets/about-section-slideshow/4.webp">
+                <img src="./assets/about-section-slideshow/5.webp">
+                <img src="./assets/about-section-slideshow/6.webp">
+                <img src="./assets/about-section-slideshow/7.webp">
+                <img src="./assets/about-section-slideshow/8.webp">
+                <img src="./assets/about-section-slideshow/9.webp">
+                <img src="./assets/about-section-slideshow/10.webp">
+            </div>
+			<div id="about-section-texts">
+				<div class="row">
+					<div>
+						<h6 class="text-uppercase mb-1" style=" font-size: 25px; font-weight: 700; margin-left: 35px;">About</h6>
+						<div style="display: flex; height: fit-content; margin-bottom: 40px;">	
+							<div style="border-left: 9px dotted #2d7777; width: 9px; margin-right: 20px;"></div>
+							<h2 style="color: #2d7777; font-size: min(15vw, 6rem); font-weight: 800; line-height: 1.1; margin: 0px; text-align: left;">INNOWAVE<br>2025</h2>
+						</div>
+					</div>
+					<div class="col-md-6">
+						<p>
+							<span style="font-weight: bold; color: #2d7777;">Innowave 2025</span> is the official Entrepreneurship
+							Summit of CHRIST (Deemed to be University), a two-day long event encompassing startups, incubation,
+							entrepreneurship and everything in between. The summit, spanning the entirety of CHRIST (Deemed to be
+							University)'s 28-acre campus, will host numerous activities and programmes. It will bring to the fore
+							entrepreneurs, innovators, incubators, speakers and investors to celebrate and bolster the
+							entrepreneurial ecosystem.
+						</p>
+					</div>
+					<div class="col-md-6">
+						<p>
+							The summit, which will delve into the profound depths of entrepreneurship culture, will conduct
+							activities like engrossing panel discussions, informative masterclasses, engaging speaker sessions, job
+							and placement fares, cut-throat competitions, investors' meet and much more! The summit, open to
+							students and people from various disciplines and fields, will allow them to come together and explore
+							their innovative ideas and put their entrepreneurial skills to test. It will enable them to learn from
+							the very best, attend educational sessions, partake in intense competitions and network with other whiz
+							entrepreneurs.
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section style="background: url('./assets/blue-green-dark-background.webp') no-repeat center center / cover;">
+			<div class="container py-5">				
+				<h2 class="section-title" style="color: #e9eeee; font-size: min(15vw, 6rem); font-weight: 800;">THE OBJECTIVES</h2><br><br><br>
+				<div class="row justify-content-center mb-4">
+					<div class="col-md-4">
+						<div class="objective-box">INNOFAIR aims to bridge the gap between student entrepreneurs and key stakeholders in the business ecosystem.</div>
+					</div>
+					<div class="col-md-4">
+						<div class="objective-box">INNOFAIR 2025 aspires to celebrate the entrepreneurial journey of students while fostering an ecosystem of innovation and growth.</div>
+					</div>
+					<div class="col-md-4">
+						<div class="objective-box">It invites professionals, investors, and enthusiasts to witness the pioneering efforts of the next generation of leaders.</div>
+					</div>
+				</div>
+			</div>
+			<section id="aboutHostSection" class="about-host-section" >
+				<h2 class="section-title" style="font-size: min(15vw, 6rem); font-weight: 800;">ABOUT THE HOST</h2><br>
+				<a href="https://m.christuniversity.in/center/C/Christ-Incubation-and-Entrepreneurship-Support-Cell" target="_blank"><img src="./assets/Group 2.webp" alt="CIC Logo" class="host-logo"></a>
+				<br><br>
+				<p class="host-description">
+					CHRIST Incubation Centre, also known as the CHRIST Incubation and Entrepreneurship Support Cell, is the official
+					incubation centre of CHRIST (Deemed to be University). The centre encourages, nurtures and supports young and
+					aspiring entrepreneurs to activate their innovative minds, chalk up creative ideas and turn them into successful
+					businesses. The incubation centre firmly believes that entrepreneurship leads to economic growth and progress,
+					and works to provide budding entrepreneurs with all the resources they need. The centre imparts access to
+					resources, mentorship, guidance, learning, networking and other amazing opportunities.
+				</p>
+				<a href="https://docs.google.com/forms/d/e/1FAIpQLSdV3bBZC3dz1qiWwudL8PGWPOwy8tFyXIJwsv_bO_lSLuj00w/closedform" class="register-button" target="_blank">Click Here to Register</a>
+		  	</section>
+		</section>
+
+		<section style="padding: 64px 30px 20px;">
+			<h2 style="color: #2d7777; font-size: min(13vw, 6rem); font-weight: 800; text-align: center;">PROPEL</h2>
+			<div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center;">
+				<img src="assets/Sponsors Logo/propel.webp" alt="Propel Logo" class="logo" style="margin-bottom: 8px;">
+				<p style="font-size: 19px; max-width: 1200px; text-align: center;">
+					Propel is a beacon of innovation, transcending the traditional boundaries of competition.
+					More than just an event, it represents a transformative platform meticulously crafted to
+					nurture the entrepreneurial spirit of India's most brilliant young minds. Hosted by
+					Innowave'25, this premier business plan pitching competition is a crucible where raw
+					creativity meets strategic thinking, where visionary ideas are forged into potential
+					market-disrupting solutions.
+				</p>
+			</div>
+			<div class="vision-section">
+				<h2>THE VISION</h2>
+				<p style="max-width: 1200px; margin: 0 auto;">
+					Propel cultivates a culture of innovation, bridging the gap between academic knowledge and
+					real-world challenges. By empowering aspiring entrepreneurs, Propel provides a launchpad for
+					transformative ideas, connecting innovators with industry leaders to shape a brighter future.
+					This platform fosters a vibrant community of problem-solvers, driving positive change.
+				</p>
+			</div>
+		</section>
+
+
+		<section id="Competitions-and-Events" >
+			<div class="container" >
+				<h3 style="color: #2d7777;font-size: min(13vw, 6rem); font-weight: 800; text-align: center;">COMPETITION STRUCTURE</h3>
+				<p style="font-size: 19px; text-align: center;">Propel unfolds across an intense <strong>two-day</strong> entrepreneurial journey, meticulously designed to test and showcase participants' strategic thinking, resilience, and innovation.</p>
+			</div>
+			
+			<div class="event-details">
+				<div class="event-card">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+						<path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-2 .89-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.11-.9-2-2-2zm0 16H5V9h14v11zm0-13H5V6h14v1z"/>
+					</svg>
+					<a href="https://calendar.app.google/zmj5QUr1cTTehMwk6" style="color: #000000; text-decoration: none;" target="_blank">December 16 & 17, 2024</a>
+				</div>
+				<div class="event-card">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+						<path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3zM8 11c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
+					</svg>
+					Team Size: 1-3 Members
+				</div>
+				<div class="event-card">
+					<i class="fa-solid fa-map-marker-alt" style="color: #2d7c7b;"></i>
+					<a href="https://maps.app.goo.gl/wDEHidkv9vw4gFiB8" style="color: #000000; text-decoration: none;" target="_blank">CHRIST (Deemed to be University), Central Campus, Hosur Road, Bangalore</a>
+				</div>
+			</div>
+		</section>
+
+		<section id="prizes-registration">
+			<h2 class="prizes-title">Prizes</h2>
+			<div id="prize-trophies">
+				<div>
+					<span>₹30,000</span><br>
+					<i class="fa-solid fa-trophy"></i>
+				</div>
+				<div>
+					<span>₹50,000</span><br>
+					<i class="fa-solid fa-trophy"></i>
+				</div>
+				<div>
+					<span>₹20,000</span><br>
+					<i class="fa-solid fa-trophy"></i>
+				</div>
+			</div>
+			<div style="padding: 0px 20px;">
+				<div class="registration-title">Registration Fees</div>
+				<div class="registration-sub">TOP 30 PARTICIPANT RATES</div>
+				<div class="fee-box">Student Fees: ₹2,500 + 18% GST</div>
+				<button class="register-btn">
+					<a href="https://forms.gle/VSwXoqM1AxWxN3Ri7" style="color: white; text-decoration: none;" target="_blank">Click Here to Register</a>
+				</button>
+				<div class="register-note">Register before December 11, 2025</div>
+			</div>
+		</section>
+
+		<section id="Innofair" style="background: url('./assets/blue-green-dark-background.webp') no-repeat center center / cover;">
+			<div class="container py-5">
+				<h2 class="section-title" style="color: #ffffff; font-size: min(15vw, 6rem); font-weight: 800;">INNOFAIR</h2>
+				<img src="./assets/Innofair.webp" alt="INNOFAIR Carnival" class="innofair-img">
+				<p class="lead">INNOFAIR 2025 stands as a distinguished platform celebrating the ingenuity and entrepreneurial spirit of students.</p>
+				<h2 class="section-title" style="color: #ffffff; font-size: min(15vw, 3rem); font-weight: 700;">The Stall</h2>
+				<div class="row justify-content-center mb-4">
+					<div class="col-md-4">
+						<div class="stall-card">
+							<img src="./assets/Innofair_stall_dimensions.webp" alt="Stall Icon" class="stall-icon">
+							<p>
+								<strong>Stall Dimensions:</strong><br>
+								10 ft x 10 ft, allocated to student entrepreneurs.
+							</p>
+						</div>
+					</div>
+					<div class="col-md-4">
+						<div class="stall-card">
+							<img src="./assets/Innofair_focus.webp" alt="Target Icon" class="stall-icon" />
+							<p>
+								<strong>Focus:</strong><br>
+								Showcasing innovative products, services, and business concepts.
+							</p>
+						</div>
+					</div>
+					<div class="col-md-4">
+						<div class="stall-card">
+							<img src="./assets/Innofair_highlights.webp" alt="Bulb Icon" class="stall-icon" />
+							<p>
+								<strong>Highlights:</strong>
+								<br>
+								Creativity, problem-solving, and addressing contemporary challenges.
+							</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+				
+		<section id="speakers">
+			<section id="past-speakers" class="position-relative py-5 text-white">
+				<div class="container position-relative">
+					<div style="display: flex; height: fit-content; margin-bottom: 40px;">	
+						<h2  style="color: #2d7777; font-size: min(15vw, 6rem); font-weight: 800; text-align: center;">PAST SPEAKERS</h2>
+					</div>
+
+					<div id="pastSpeakersCardsDiv" class="row justify-content-center gx-4 gy-4">
+						<div class="pastSpeakersCard cardToFadeIn col-md-4 hidden">
+							<div>
+								<img src="./assets/speakers/ss-rajamouli-stills-photos-pictures-16.webp" alt="S. S. Rajamouli">
+								<h4>S. S. Rajamouli</h4>
+								<p>FILMMAKER</p>
+								<span>
+									<a href="#"><i class="fab fa-instagram me-2" style="color: #104f4c;"></i></a>
+									<a href="#"><i class="fab fa-linkedin" style="color: #104f4c;"></i></a>
+								</span>
+								<p>descriptive paragraph</p>
+							</div>
+						</div>
+
+						<div class="pastSpeakersCard cardToFadeIn col-md-4 hidden">
+							<div>
+								<img src="./assets/speakers/Belson-Coutinho-1024x768.webp" alt="Belson Coutinho">
+								<h4>Belson Coutinho</h4>
+								<p>CO-FOUNDER, CMO & CXO, AKASA AIR</p>
+								<span>
+									<a href="#"><i class="fab fa-instagram me-2" style="color: #104f4c;"></i></a>
+									<a href="#"><i class="fab fa-linkedin" style="color: #104f4c;"></i></a>
+								</span>
+								<p>descriptive paragraph</p>
+							</div>
+						</div>
+
+						<div class="pastSpeakersCard cardToFadeIn col-md-4 hidden">
+							<div>
+								<img src="./assets/speakers/1VikasNahar.webp" alt="Vikas Nahar">
+								<h4>Vikas Nahar</h4>
+								<p>FOUNDER, HAPPILO</p>
+								<span>
+									<a href="#"><i class="fab fa-instagram me-2" style="color: #104f4c;"></i></a>
+									<a href="#"><i class="fab fa-linkedin" style="color: #104f4c;"></i></a>
+								</span>
+								<p>descriptive paragraph</p>
+							</div>
+						</div>
+
+						<div class="pastSpeakersCard cardToFadeIn col-md-4 hidden">
+							<div>
+								<img src="./assets/speakers/1ritesh.webp" alt="Ritesh Agarwal">
+								<h4>Ritesh Agarwal</h4>
+								<p>FOUNDER & CEO, OYO</p>
+								<span>
+									<a href="#"><i class="fab fa-instagram me-2" style="color: #104f4c;"></i></a>
+									<a href="#"><i class="fab fa-linkedin" style="color: #104f4c;"></i></a>
+								</span>
+								<p>descriptive paragraph</p>
+							</div>
+						</div>
+
+						<div class="pastSpeakersCard cardToFadeIn col-md-4 hidden">
+							<div>
+								<img src="./assets/speakers/DSC00827-1000x694.webp" alt="Raj Shamani">
+								<h4>Raj Shamani</h4>
+								<p>CONTENT CREATOR & ENTREPRENEUR</p>
+								<span>
+									<a href="#"><i class="fab fa-instagram me-2" style="color: #104f4c;"></i></a>
+									<a href="#"><i class="fab fa-linkedin" style="color: #104f4c;"></i></a>
+								</span>
+								<p>descriptive paragraph</p>
+							</div>
+						</div>
+
+						<div class="pastSpeakersCard cardToFadeIn col-md-4 hidden">
+							<div>
+								<img src="./assets/speakers/cpfgjbfg_ankur-warikoo_625x300_18_February_22.webp" alt="Ankur Warikoo">
+								<h4>Ankur Warikoo</h4>
+								<p>AUTHOR, EDUCATOR & ENTREPRENEUR</p>
+								<span>
+									<a href="#"><i class="fab fa-instagram me-2" style="color: #104f4c;"></i></a>
+									<a href="#"><i class="fab fa-linkedin" style="color: #104f4c;"></i></a>
+								</span>
+								<p>descriptive paragraph</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="past-sponsors" class="position-relative py-5 text-white">
+				<div class="container position-relative">
+					<div style="display: flex; height: fit-content; margin-bottom: 40px;">	
+						<div style="border-left: 9px dotted #2d7777; width: 9px; margin-right: 20px;"></div>
+						<h2 style="color: #2d7777; font-size: min(15vw, 6rem); font-weight: 800; line-height: 1.1; margin: 0px; text-align: left;">Past<br>Sponsors</h2>
+					</div>
+			
+					<div id="sponsorCardsDiv" class="row justify-content-center g-4">
+						<div class="sponsor-card cardToFadeIn hidden">
+							<div>
+								<img src="./assets/Sponsors Logo/Kreo.webp" class="sponsor-logo" alt="KREO">
+								<h4 class="sponsor-title">Official Sponsor</h4>
+							</div>
+						</div>
+						
+						
+						<div class="sponsor-card cardToFadeIn hidden">
+							<div>
+								<img src="./assets/Sponsors Logo/falhari.webp" class="sponsor-logo" alt="Food Partner">
+								<h4 class="sponsor-title">Food Partner</h4>
+							</div>
+						</div>
+						
+						<div class="sponsor-card cardToFadeIn hidden">
+							<div>
+								<img src="./assets/Sponsors Logo/bookmyshow.webp" class="sponsor-logo" alt="Ticketing Partner">
+								<h4 class="sponsor-title">Ticketing Partner</h4>
+							</div>
+							
+						</div>
+					
+						<div class="sponsor-card cardToFadeIn hidden">
+							<div>
+								<img src="./assets/Sponsors Logo/TROI.webp" class="sponsor-logo" alt="Gifting Partner">
+								<h4 class="sponsor-title">Gifting Partner</h4>
+							</div>
+						</div>
+					
+						<div class="sponsor-card cardToFadeIn hidden">
+							<div>
+								<img src="./assets/Sponsors Logo/EGInked.webp" class="sponsor-logo" alt="Printing Partner">
+								<h4 class="sponsor-title">Printing Partner</h4>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+		</section>
+
+		<section id="Our-team" class="position-relative py-5 text-white">
+
+			<div style="display: flex; height: fit-content; margin-bottom: 40px; justify-content: center;">
+				<div style="border-left: 9px dotted #2d7777; width: 9px; margin-right: 20px;"></div>
+				<h2 style="color: #2d7777; font-size: min(15vw, 6rem); font-weight: 800; line-height: 1.1; margin: 0px; text-align: left;">Our Team</h2>
+			</div>
+
+			<section id="teamSection">
+				<div class="carousel">
+					<div class="carousel-track" id="carouselTrack">
+						<div class="team-member">
+							<img src="assets/demo.webp" alt="Tom Holand" loading="lazy">
+							<div class="info">
+								<h3>a</h3>
+								<p>a</p>
+								<a href="#" target="_blank" rel="noopener noreferrer" class="linkedin-icon" aria-label="Tom Holand LinkedIn profile">
+									<i class="fab fa-linkedin"></i>
+								</a>
+							</div>
+						</div>
+						<div class="team-member">
+							<img src="assets/demo.webp" alt="Thejus" loading="lazy">
+							<div class="info">
+								<h3>b</h3>
+								<p>b</p>
+								<a href="#" target="_blank" rel="noopener noreferrer" class="linkedin-icon" aria-label="Thejus LinkedIn profile">
+									<i class="fab fa-linkedin"></i>
+								</a>
+							</div>
+						</div>
+						<div class="team-member">
+							<img src="assets/demo.webp" alt="ChandraShekar" loading="lazy">
+							<div class="info">
+								<h3>c</h3>
+								<p>c</p>
+								<a href="#" target="_blank" rel="noopener noreferrer" class="linkedin-icon" aria-label="ChandraShekar LinkedIn profile">
+									<i class="fab fa-linkedin"></i>
+								</a>
+							</div>
+						</div>
+						<div class="team-member">
+							<img src="assets/demo.webp" alt="Queens" loading="lazy">
+							<div class="info">
+								<h3>d</h3>
+								<p>d</p>
+								<a href="#" target="_blank" rel="noopener noreferrer" class="linkedin-icon" aria-label="Queens LinkedIn profile">
+									<i class="fab fa-linkedin"></i>
+								</a>
+							</div>
+						</div>
+						<div class="team-member">
+							<img src="assets/demo.webp" alt="SnnopDogg" loading="lazy">
+							<div class="info">
+								<h3>e</h3>
+								<p>e</p>
+								<a href="#" target="_blank" rel="noopener noreferrer" class="linkedin-icon" aria-label="SnnopDogg LinkedIn profile">
+									<i class="fab fa-linkedin"></i>
+								</a>
+							</div>
+						</div>
+						<div class="team-member">
+							<img src="assets/demo.webp" alt="cute.as.ducks" loading="lazy">
+							<div class="info">
+								<h3>f</h3>
+								<p>f</p>
+								<a href="#" target="_blank" rel="noopener noreferrer" class="linkedin-icon" aria-label="cute.as.ducks LinkedIn profile">
+									<i class="fab fa-linkedin"></i>
+								</a>
+							</div>
+						</div>
+						<div class="team-member">
+							<img src="assets/demo.webp" alt="google_was_my_idea" loading="lazy">
+							<div class="info">
+								<h3>g</h3>
+								<p>g</p>
+								<a href="#" target="_blank" rel="noopener noreferrer" class="linkedin-icon" aria-label="google_was_my_idea LinkedIn profile">
+									<i class="fab fa-linkedin"></i>
+								</a>
+							</div>
+						</div>
+						<div class="team-member">
+							<img src="assets/demo.webp" alt="HairyPoppins" loading="lazy">
+							<div class="info">
+								<h3>h</h3>
+								<p>h</p>
+								<a href="#" target="_blank" rel="noopener noreferrer" class="linkedin-icon" aria-label="HairyPoppins LinkedIn profile">
+									<i class="fab fa-linkedin"></i>
+								</a>
+							</div>
+						</div>
+						<div class="team-member">
+							<img src="assets/demo.webp" alt="Queens" loading="lazy">
+							<div class="info">
+								<h3>i</h3>
+								<p>i</p>
+								<a href="#" target="_blank" rel="noopener noreferrer" class="linkedin-icon" aria-label="Queens LinkedIn profile">
+									<i class="fab fa-linkedin"></i>
+								</a>
+							</div>
+						</div>
+						<div class="team-member">
+							<img src="assets/demo.webp" alt="SnnopDogg" loading="lazy"><div class="info">
+								<h3>j</h3>
+								<p>j</p>
+								<a href="#" target="_blank" rel="noopener noreferrer" class="linkedin-icon" aria-label="SnnopDogg LinkedIn profile">
+									<i class="fab fa-linkedin"></i>
+								</a>
+							</div>
+						</div>
+						<div class="team-member">
+							<img src="assets/demo.webp" alt="Tom Holand" loading="lazy">
+							<div class="info">
+								<h3>a</h3>
+								<p>a</p>
+								<a href="#" target="_blank" rel="noopener noreferrer" class="linkedin-icon" aria-label="Tom Holand LinkedIn profile">
+									<i class="fab fa-linkedin"></i>
+								</a>
+							</div>
+						</div>
+						<div class="team-member">
+							<img src="assets/demo.webp" alt="Thejus" loading="lazy">
+							<div class="info">
+								<h3>b</h3>
+								<p>b</p>
+								<a href="#" target="_blank" rel="noopener noreferrer" class="linkedin-icon" aria-label="Thejus LinkedIn profile">
+									<i class="fab fa-linkedin"></i>
+								</a>
+							</div>
+						</div>
+						<div class="team-member">
+							<img src="assets/demo.webp" alt="ChandraShekar" loading="lazy">
+							<div class="info">
+								<h3>c</h3>
+								<p>c</p>
+								<a href="#" target="_blank" rel="noopener noreferrer" class="linkedin-icon" aria-label="ChandraShekar LinkedIn profile">
+									<i class="fab fa-linkedin"></i>
+								</a>
+							</div>
+						</div>
+						<div class="team-member">
+							<img src="assets/demo.webp" alt="Queens" loading="lazy">
+							<div class="info">
+								<h3>d</h3>
+								<p>d</p>
+								<a href="#" target="_blank" rel="noopener noreferrer" class="linkedin-icon" aria-label="Queens LinkedIn profile">
+									<i class="fab fa-linkedin"></i>
+								</a>
+							</div>
+						</div>
+						<div class="team-member">
+							<img src="assets/demo.webp" alt="SnnopDogg" loading="lazy">
+							<div class="info">
+								<h3>e</h3>
+								<p>e</p>
+								<a href="#" target="_blank" rel="noopener noreferrer" class="linkedin-icon" aria-label="SnnopDogg LinkedIn profile">
+									<i class="fab fa-linkedin"></i>
+								</a>
+							</div>
+						</div>
+						<div class="team-member">
+							<img src="assets/demo.webp" alt="cute.as.ducks" loading="lazy">
+							<div class="info">
+								<h3>f</h3>
+								<p>f</p>
+								<a href="#" target="_blank" rel="noopener noreferrer" class="linkedin-icon" aria-label="cute.as.ducks LinkedIn profile">
+									<i class="fab fa-linkedin"></i>
+								</a>
+							</div>
+						</div>
+						<div class="team-member">
+							<img src="assets/demo.webp" alt="google_was_my_idea" loading="lazy">
+							<div class="info">
+								<h3>g</h3>
+								<p>g</p>
+								<a href="#" target="_blank" rel="noopener noreferrer" class="linkedin-icon" aria-label="google_was_my_idea LinkedIn profile">
+									<i class="fab fa-linkedin"></i>
+								</a>
+							</div>
+						</div>
+						<div class="team-member">
+							<img src="assets/demo.webp" alt="HairyPoppins" loading="lazy">
+							<div class="info">
+								<h3>h</h3>
+								<p>h</p>
+								<a href="#" target="_blank" rel="noopener noreferrer" class="linkedin-icon" aria-label="HairyPoppins LinkedIn profile">
+									<i class="fab fa-linkedin"></i>
+								</a>
+							</div>
+						</div>
+						<div class="team-member">
+							<img src="assets/demo.webp" alt="Queens" loading="lazy">
+							<div class="info">
+								<h3>i</h3>
+								<p>i</p>
+								<a href="#" target="_blank" rel="noopener noreferrer" class="linkedin-icon" aria-label="Queens LinkedIn profile">
+									<i class="fab fa-linkedin"></i>
+								</a>
+							</div>
+						</div>
+						<div class="team-member">
+							<img src="assets/demo.webp" alt="SnnopDogg" loading="lazy">
+							<div class="info">
+								<h3>j</h3>
+								<p>j</p>
+								<a href="#" target="_blank" rel="noopener noreferrer" class="linkedin-icon" aria-label="SnnopDogg LinkedIn profile">
+									<i class="fab fa-linkedin"></i>
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+		</section>
+		<!--
+		<section class="gallery-section">
+			<h1 style="color: #2d7777; font-size: min(15vw, 6rem); font-weight: 800; line-height: 1.1; margin: 0px; text-align: center;">GALLERY</h1>
+			<div class="gallery-container">
+				<div class="gallery-main-wrapper">
+					<div class="gallery-main-track" id="gallery-track">
+						<img class="slide" src="assets/images/DSC07038.webp" />
+						<img class="slide" src="assets/images/DSC07039.webp" />
+						<img class="slide" src="assets/images/DSC07040.webp" />
+						<img class="slide" src="assets/images/DSC07041.webp" />
+						<img class="slide" src="assets/images/DSC07042.webp" />
+						<img class="slide" src="assets/images/DSC07043.webp" />
+						<img class="slide" src="assets/images/DSC07044.webp" />
+					</div>
+					<button id="prev-btn" class="nav-btn">&#10094;</button>
+					<button id="next-btn" class="nav-btn">&#10095;</button>
+				</div>
+
+				<div class="gallery-thumbnails">
+					<img src="assets/images/DSC07038.webp" class="thumb active">
+					<img src="assets/images/DSC07039.webp" class="thumb">
+					<img src="assets/images/DSC07040.webp" class="thumb">
+					<img src="assets/images/DSC07041.webp" class="thumb">
+					<img src="assets/images/DSC07042.webp" class="thumb">
+					<img src="assets/images/DSC07043.webp" class="thumb">
+					<img src="assets/images/DSC07044.webp" class="thumb">
+				</div>
+			</div>
+		</section>
+		<script>
+			const track = document.getElementById('gallery-track');
+			const slides = document.querySelectorAll('.slide');
+			const thumbnails = document.querySelectorAll('.thumb');
+			const slideCount = slides.length;
+			const mainWrapper = document.querySelector('.gallery-main-wrapper');
+			let currentIndex = 0;
+			let autoPlayInterval;
+
+			function updateSlidePosition() {
+				track.style.transform = `translateX(-${currentIndex * 100}%)`;
+				thumbnails.forEach(t => t.classList.remove('active'));
+				thumbnails[currentIndex].classList.add('active');
+			}
+
+			function showNext() {
+				currentIndex = (currentIndex + 1) % slideCount;
+				updateSlidePosition();
+			}
+
+			function showPrev() {
+				currentIndex = (currentIndex - 1 + slideCount) % slideCount;
+				updateSlidePosition();
+			}
+
+			function startAutoPlay() {
+				autoPlayInterval = setInterval(showNext, 4000);
+			}
+
+			function stopAutoPlay() {
+				clearInterval(autoPlayInterval);
+			}
+
+			document.getElementById('prev-btn').addEventListener('click', () => {
+				stopAutoPlay();
+				showPrev();
+				startAutoPlay();
+			});
+
+			document.getElementById('next-btn').addEventListener('click', () => {
+				stopAutoPlay();
+				showNext();
+				startAutoPlay();
+			});
+
+			thumbnails.forEach((thumb, index) => {
+				thumb.addEventListener('click', () => {
+				stopAutoPlay();
+				currentIndex = index;
+				updateSlidePosition();
+				startAutoPlay();
+				});
+			});
+
+			mainWrapper.addEventListener('mouseenter', stopAutoPlay);
+			mainWrapper.addEventListener('mouseleave', startAutoPlay);
+
+			updateSlidePosition();
+			startAutoPlay();
+		</script> -->
+
+
+		<footer style="color: #000; background: url('./assets/blue-green-dark-background.webp'); background-repeat: no-repeat; background-size: cover; padding: 48px 0px;">
+			<div class="footer-container">
+				<img src="assets/christ Logo.webp" id="christ_logo" alt="University Logo">
+				<div class="footer-row">
+					<!-- Quick Links
+					<div class="footer-col">
+						<h5 class="animate__animated animate__fadeInUp">Quick Links</h5>
+						<ul>
+							<li><a href="index.html">Home</a></li>
+							<li><a href="#about-innowave">About</a></li>
+							<li><a href="#speakers">Our Collaborators</a></li>
+							<li><a href="#Competitions-and-Events">Competitions & Events</a></li>
+							<li><a href="#Innofair">Innofair</a></li>
+							<li><a href="Off-stage.html">Off-stage Events</a></li>
+							<li><a href="On-stage.html">On-Stage Events</a></li>
+						</ul>
+					</div> -->
+
+					<!-- Contact Info -->
+					<div class="footer-col">
+						<h5 class="animate__animated animate__fadeInUp">Contact</h5>
+						<p>Email: <a href="mailto:fest@abc.edu">fest@abc.edu</a></p>
+						<p>Phone: +91 9876543210</p>
+						<a href="https://maps.app.goo.gl/7NXAhesxVLy8Qbe2A" target="_blank">View Map</a><br>
+					</div>
+
+					<!-- Social Media and Newsletter -->
+					<div class="footer-col">
+						<h5 class="animate__animated animate__fadeInUp">Follow Us</h5>
+						<a href="#"><i class="fab fa-instagram"></i></a>&nbsp;
+						<a href="#"><i class="fab fa-linkedin"></i></a>&nbsp;
+						<a href="#"><i class="fab fa-facebook"></i></a>&nbsp;
+						<a href="#"><i class="fab fa-youtube"></i></a>&nbsp;
+						<a href="#"><i class="fab fa-twitter"></i></a>
+					</div>
+				</div>
+
+				<!-- Fest Logo Centered
+				<div class="text-center my-4 animate__animated animate__zoomIn">
+					<a href="#logo-section"><img src="assets/Innowave logo (year detached).webp" alt="Fest Logo" class="img-fluid logo5-hover" style="max-height: 80px;"></a>
+					<p class="fst-italic" style="color: #ffffff;">“tagline placeholder”</p>
+				</div> -->
+				<!-- Sponsors Carousel
+				<div class="text-center mb-4 fade-in-custom">
+					<h6 class="text-uppercase mb-3" style="color: #ffffff;">Our Sponsors</h6>
+					<div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+						<a href="https://kreo-tech.com/" target="_blank">
+							<img class="sponsor-logo" src="assets/Sponsors Logo/Kreo.webp" alt="Kreo" height="40" style="margin-top: 10px;">
+						</a>
+						<a href="https://falhari.com/" target="_blank">
+							<img class="sponsor-logo" src="assets/Sponsors Logo/falhari.webp" alt="falhari" height="60">
+						</a>
+						<a href="https://in.bookmyshow.com/" target="_blank">
+							<img class="sponsor-logo" src="assets/Sponsors Logo/bookmyshow.webp" alt="bookmyshow" height="60">
+						</a>
+						<a href="https://therootsofindia.com/" target="_blank">
+							<img class="sponsor-logo" src="assets/Sponsors Logo/TRIo.webp" alt="TRIo" height="60">
+						</a>
+						<a href="https://everything-gets-inked.ueniweb.com/" target="_blank">
+							<img class="sponsor-logo" src="assets/Sponsors Logo/E.webp" alt="E" height="60">
+						</a>
+					</div>
+				</div> -->
+				<!-- Credits
+				<div class="text-center pt-3 border-top animate__animated animate__fadeInUp" style="color: #ffffff;">
+					<small>
+						<a href="https://www.instagram.com/christ_university_bangalore?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" style="text-decoration: none; color: inherit;" target="_blank">Instagram</a> |
+						<a href="https://linkedin.com/school/christ-university-bangalore/" style="text-decoration: none; color: inherit;" target="_blank">LinkedIn</a>
+					</small>
+				</div> -->
+			</div>
+		</footer>
+		<script src="./script.js"></script>
+		<!-- AOS scroll animation library -->
+		<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+		<script>
+		  AOS.init({
+			  duration: 1200,
+			  once: true,
+			  offset: 80,
+		  });
+		</script>
+	</body>
+</html>
